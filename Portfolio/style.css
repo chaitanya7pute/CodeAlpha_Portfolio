@@ -1,0 +1,128 @@
+/* Task-3 : Portfolio. */
+
+/* Global Styles */
+  /* * → Universal selector (applies to all elements). */
+  /* margin: 0; → Removes default outer spacing. */
+  /* padding: 0; → Removes default inner spacing. */
+  /* box-sizing: border-box; → Makes width/height calculations include padding and border (easier layout control). */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+  /* body → Styles the whole page. */
+  /* font-family: 'Poppins', sans-serif; → Uses Poppins font, fallback to sans-serif. */
+  /* background: #0d0d0d; → Dark background color. */
+  /* color: #eaeaea; → Light gray text color. */
+body { font-family: 'Poppins', sans-serif; background: #0d0d0d; color: #eaeaea; }
+
+/* Navbar */
+  /* header → Styles the top navigation bar. */
+  /* background: rgba(20,20,20,0.9); → Dark semi-transparent background. */
+  /* top: 0; → Aligns at the very top. */
+  /* z-index: 100; → Keeps it above other elements. */
+  /* backdrop-filter: blur(10px); → Adds blur effect behind the header. */
+header { background: rgba(20,20,20,0.9); padding: 15px 30px; position: fixed; width: 100%; top: 0; z-index: 100; backdrop-filter: blur(10px); }
+
+  /* .navbar → Container for logo + links. */
+  /* display: flex; → Uses flexbox layout. */
+  /* justify-content: space-between; → Logo left, links right. */
+.navbar { display: flex; justify-content: space-between; align-items: center; }
+
+  /* .logo → Styles your name/logo. */
+  /* color: #fff; → White text. */
+  /* font-weight: 700; → Bold. */
+.logo { color: #fff; font-weight: 700; }
+
+  /* .nav-links → Removes bullet points (list-style: none). */
+  /* display: flex; → Aligns links horizontally. */
+.nav-links { list-style: none; display: flex; }
+
+  /* Adds spacing between each link. */
+.nav-links li { margin-left: 20px; }
+
+  /* text-decoration: none; → Removes underline. */
+  /* transition: color 0.3s; → Smooth color change on hover. */
+.nav-links a { color: #eaeaea; text-decoration: none; transition: color 0.3s; }
+
+  /* On hover, links turn coral red. */
+.nav-links a:hover { color: #ff6b6b; }
+
+/* Hero Section */
+  /* .hero → Full viewport height (100vh). */
+  /* padding: 0 20px; → Horizontal spacing. */
+.hero { height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #141e30, #243b55); text-align: center; padding: 0 20px; }
+
+  /* Large white heading. */
+.hero-content h2 { font-size: 3rem; margin-bottom: 20px; color: #fff; }
+
+  /* Highlights your name in coral red. */
+.hero-content span { color: #ff6b6b; }
+
+  /* Slightly smaller gray text for description lines. */
+.hero-content p { font-size: 1.2rem; margin-bottom: 30px; color: #ccc; }
+
+  /* .btn → Coral button with rounded edges. */
+.hero-btn { margin-top: 20px; }
+.btn { background: #ff6b6b; color: #fff; padding: 12px 25px; border-radius: 30px; text-decoration: none; transition: transform 0.3s, background 0.3s; display: inline-block; }
+
+  /* /* On hover → Darker coral + slight zoom effect. */  
+.btn:hover { background: #ff4757; transform: scale(1.1); }
+
+/* Sections */
+  /* .section → Adds spacing and centers text. */
+  /* Headings are white, medium size. */
+.section { padding: 80px 20px; text-align: center; }
+.section h2 { margin-bottom: 30px; font-size: 2rem; color: #fff; }
+
+/* Glassmorphism Effect */
+  /* .glass → Transparent frosted glass look. */
+  /* Rounded corners, blur, shadow. */
+.glass { background: rgba(255,255,255,0.05); border-radius: 15px; padding: 30px; backdrop-filter: blur(10px); box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+
+/* About */
+  /* Flex layout with wrapping. */
+  /* Profile image circular with shadow. */
+  /* Paragraphs gray with good spacing. */
+.about-container { display: flex; align-items: center; justify-content: center; gap: 30px; flex-wrap: wrap; }
+.about-container img { width: 150px; border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.6); }
+.about-container p { color: #ccc; line-height: 1.6; }
+
+/* Projects */
+  /* Responsive grid layout for project cards. */
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+  /* Cards lift and zoom slightly on hover. */
+.card { transition: transform 0.3s; padding: 20px; border-radius: 10px; }
+.card:hover { transform: translateY(-10px) scale(1.05); }
+
+  /* Titles white, descriptions gray. */
+  /* Links always blue (#1e90ff), coral on hover. */
+.card h3 { color: #fff; margin-bottom: 10px; }
+.card p { color: #ccc; margin-bottom: 10px; }
+.card a { color: #1e90ff; text-decoration: none; font-weight: 500; }
+.card a:hover { color: #ff6b6b; }
+
+/* Resume */
+  /* Clean list, no bullets, gray text. */
+.resume-list { list-style: none; padding: 0; }
+.resume-list li { margin: 10px 0; color: #ccc; }
+
+/* Contact Links */
+  /* Ensures contact links (email, LinkedIn, GitHub) are always blue before and after click. */
+  /* Hover → coral + underline. */
+#contact a:link,
+#contact a:visited,
+#contact a:active {
+  color: #1e90ff; /* Always blue */
+  text-decoration: none;
+}
+#contact a:hover {
+  color: #ff6b6b; /* Coral on hover */
+  text-decoration: underline;
+}
+
+/* Footer */
+  /* Footer has dark background, light text. */
+  /* Links blue, coral on hover. */
+  /* Border-top separates footer visually. */
+footer { background: rgba(20,20,20,0.9); color: #ccc; text-align: center; padding: 20px; border-top: 1px solid #333; backdrop-filter: blur(10px); }
+footer a { color: #1e90ff; text-decoration: none; margin: 0 8px; }
+footer a:hover { color: #ff6b6b; text-decoration: underline; }

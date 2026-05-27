@@ -1,0 +1,162 @@
+<!-- Task-3 : Portfolio-->
+
+  <!-- Declares the document type. -->
+  <!-- Tells the browser this is an HTML5 document. -->
+<!DOCTYPE html>
+
+  <!-- <html> → Root element of the page. -->
+  <!-- lang="en" → Language is English. -->
+<html lang="en">
+
+  <!-- Contains metadata (info about the page, not visible content). -->
+<head>
+
+    <!-- Sets character encoding to UTF‑8 (supports all characters, emojis, etc.). -->
+  <meta charset="UTF-8">
+
+    <!-- Ensures the page is responsive on mobile devices. -->
+    <!-- width=device-width → Matches screen width. -->
+    <!-- initial-scale=1.0 → Zoom level is normal. --> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaitanya | Portfolio</title>
+
+    <!-- Links external CSS file (style.css) for styling. -->
+  <link rel="stylesheet" href="style.css">
+
+    <!-- Imports Google Fonts (Poppins in weights 300, 500, 700). -->
+     <!-- rel="stylesheet" → It’s a stylesheet link. -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+  <!-- <body> → Contains all visible content of the page. -->
+<body>
+
+  <!-- Navbar -->
+    <!-- <header> → Top section of the page. -->
+  <header>
+
+      <!-- <nav> → Navigation bar. -->
+      <!-- <h1 class="logo"> → Your name as logo. -->  
+    <nav class="navbar">
+      <h1 class="logo">Chaitanya Ravindra Satpute</h1>
+      <ul class="nav-links">
+
+          <!-- <a href="#about"> → Anchor link to section with ID about. -->
+          <!-- #projects, #resume, #contact → Internal page links. -->
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+    <!-- <section> → Defines a section. -->
+    <!-- class="hero" → Styled as hero section. -->
+  <section class="hero">
+    <div class="hero-content">
+
+        <!-- <span> → Highlights your name in different color. -->
+      <h2>Hello, I'm <span>Chaitanya Ravindra Satpute</span></h2>
+      <p>Computer Science Student | Web & AI-ML Enthusiast</p>
+      <p>Passionate about building modern web applications and exploring AI.</p>
+      <p>Turning ideas into interactive projects with clean design.</p>
+      <p>Always learning, experimenting, and sharing knowledge.</p>
+
+          <!-- Container for button. -->
+      <div class="hero-btn">
+
+          <!-- Button linking to Projects section. -->
+        <a href="#projects" class="btn">Explore My Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+    <!-- id="about" → Target for navbar link. -->
+    <!-- class="section glass" → Styled with section + glassmorphism. -->
+  <section id="about" class="section glass">
+    <h2>About Me</h2>
+    <div class="about-container">
+
+        <!-- Profile photo. -->
+      <img src="images/profile.jpg" alt="Profile Picture">
+      <p>I am a BCS student passionate about building modern web applications and exploring machine learning. I enjoy working on MERN stack projects and responsive designs.</p>
+      <p>💻 Skilled in HTML, CSS, JavaScript, Python, and MERN stack development, I enjoy turning ideas into interactive projects with clean design and responsive layouts.</p>
+      <p>📊 Experienced in machine learning basics, including Convolutional Neural Networks (CNNs), with projects like Spam Email Classifier and Handwritten Digit Recognizer.</p>
+      <p>🌐 I am actively working on Internships and Personal projects that combine web development and AI, such as Vulnerability scanners, and MERN-based applications.</p>
+      <p>🚀 Beyond coding, I am deeply interested in professional branding, sharing my learning journey on LinkedIn, and collaborating with peers to solve real-world problems.</p>
+      <p>🎯 My goal is to grow as a Full-stack developer and AI enthusiast, contributing to innovative solutions that make technology more accessible and impactful.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+    <!-- id="projects" → Target for navbar link. -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+      <!-- Grid layout. -->
+    <div class="projects-grid">
+
+        <!-- Link to GitHub repo, opens in new tab. -->
+      <div class="card glass"><h3>Guessing Game</h3><p>Text-based number guessing game.</p><a href="https://github.com/chaitanya7pute/Number-Guessing-Game" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Number Pattern</h3><p>Generates mathematical patterns using loops.</p><a href="https://github.com/chaitanya7pute/Inverted-Pyramid" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Task Manager</h3><p>Simple CRUD-based task management app.</p><a href="https://github.com/chaitanya7pute/CRUD-Operations" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Temperature Converter</h3><p>Converts Celsius, Fahrenheit, Kelvin.</p><a href="https://github.com/chaitanya7pute/Temperature-Converter" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>CRUD Application</h3><p>Console-based Create, Read, Update, Delete app.</p><a href="https://github.com/chaitanya7pute/Persistent-CRUD-Application" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Interactive Web Scraping</h3><p>Python web scraper for The Hindu news.</p><a href="https://github.com/chaitanya7pute/Interactive-Web-Scraping" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Image Gallery</h3><p>Responsive gallery with hover effects.</p><a href="https://github.com/chaitanya7pute/CodeAlpha_Image-Gallery" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Calculator</h3><p>Basic calculator with arithmetic operations.</p><a href="https://github.com/chaitanya7pute/CodeAlpha_Calculator" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Handwritten Digit Recognizer</h3><p>ML model using CNN on MNIST dataset.</p><a href="https://github.com/chaitanya7pute/Handwritten-Digit-Recognizer" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Spam Email Classifier</h3><p>Naive Bayes classifier for spam detection.</p><a href="https://github.com/chaitanya7pute/Spam-Email-Classifier" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>MERN App</h3><p>Full-stack app with React, Node, MongoDB.</p><a href="https://github.com/chaitanya7pute/Maincrafts_MERN-App" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Password Strength Analyzer</h3><p>Checks password strength with regex rules.</p><a href="https://github.com/chaitanya7pute/Password-Strength-Analyzer" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Vulnerability Scanner</h3><p>Scans web apps for common security flaws.</p><a href="https://github.com/chaitanya7pute/Vulnerability-Scanner" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Email Detection Model</h3><p>ML model to detect spam/ham emails.</p><a href="https://github.com/chaitanya7pute/Phishing-Email-Detection-Model" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>Secure Login System</h3><p>Authentication system with styled UI.</p><a href="https://github.com/chaitanya7pute/Secure-Login-System" target="_blank">View Repo</a></div>
+      <div class="card glass"><h3>General Quiz App</h3><p>Solve multiple choice questions.</p><a href="https://github.com/chaitanya7pute/quiz-app" target="_blank">View Repo</a></div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+    <!-- id="resume" → Target for navbar link. -->
+  <section id="resume" class="section glass">
+    <h2>Resume</h2>
+    <ul class="resume-list">
+
+          <!-- <strong> → Bold labels (Education, Skills, etc.). -->
+       <li><strong>Education:</strong> BCS Student, Deogiri College</li>
+    <li><strong>Skills:</strong> C/C++, HTML, CSS, JavaScript, SQL, Java, Python, PHP, MERN Stack, DSA, Swing UI</li>
+    <li><strong>Internships:</strong> CodeAlpha, Cognifyz Tech, CODEC Tech, Soft-Nexis Tech, Thiranex Pvt. Ltd, Maincrafts Technologies</li>
+    <li><strong>Certifications:</strong> Internships Completion</li>
+    <li><strong>Achievements:</strong> Internship Offer Letters from various companies.</li>
+    <li><strong>Soft Skills:</strong> Team Collaboration, Problem-Solving, Communication, Public Speaking</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+    <!-- id="contact" → Target for navbar link. -->
+  <section id="contact" class="section glass">
+    <h2>Contact Me</h2>
+
+      <!-- mailto: → Opens email client. -->
+    <p>Email: <a href="mailto:crsatpute3344@gmail.com">crsatpute3344@gmail.com</a></p>
+
+      <!-- target="_blank" → Opens links in new tab. -->
+    <p>LinkedIn: <a href="https://linkedin.com/in/chaitanya-satpute-1b2701328/" target="_blank">My LinkedIn</a></p>
+    <p>GitHub: <a href="https://github.com/chaitanya7pute" target="_blank">My GitHub</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+      <!--  Copyright symbol + year. -->
+    <p>© 2026 Chaitanya | Turning Ideas into Reality</p>
+  </footer>
+
+    <!-- Loads external JavaScript file (script.js). -->
+    <!-- Adds smooth scroll + navbar background change functionality. -->
+  <script src="script.js"></script>
+</body>
+</html>
